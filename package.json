@@ -1,0 +1,25 @@
+{
+  "name": "browser_cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "dependencies": {
+    "@ai-sdk/google": "^2.0.11",
+    "@openai/agents": "^0.1.0",
+    "@openai/agents-extensions": "^0.1.0",
+    "@openrouter/ai-sdk-provider": "^1.1.2",
+    "dotenv": "^17.2.1",
+    "kleur": "^4.1.5",
+    "openai": "^5.16.0",
+    "playwright": "^1.55.0",
+    "zod": "^3.25.76"
+  }
+}
